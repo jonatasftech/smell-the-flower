@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rosa vs Shadow</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="hud">
+      <div class="hud-item">Pontos: <strong id="score">0</strong></div>
+      <div class="hud-item">Pétalas: <strong id="petals-left">0</strong></div>
+      <div class="hud-item">Vidas: <strong id="lives">3</strong></div>
+    </section>
+    <section class="scent-box" aria-label="Poder do cheiro">
+      <span>Cheiro</span>
+      <div class="scent-meter"><div id="scent-fill"></div></div>
+      <strong id="scent-value">100%</strong>
+    </section>
+    <canvas id="game" width="672" height="672" aria-label="Jogo estilo pacman"></canvas>
+    <p id="status">Use as setas ou WASD para mover a rosa.</p>
+  </main>
+  <script src="./game.js"></script>
+</body>
+</html>
